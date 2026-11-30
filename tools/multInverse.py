@@ -7,7 +7,8 @@ class multInverse:
         with each iteration, we go one step down in the euclidian algorithm
         to find a smaller and smaller remainder untill we reach the gcd
     
-        the way to obtain the s,t value for each step is obtain by generalizing the q,r,s,t of each step of the euclidian algorithm
+        the way to obtain the s,t value for each step is obtain by generalizing the q,r,s,t of each step of the euclidian algorithm,
+        then substituting r(i-2) = s*A + t*B into r(i-2) = r(i-2) - q * r(i-1)
     
         we eventually have 
         gcd(A,B) = s * A + t * B
@@ -42,3 +43,6 @@ class multInverse:
         if gcd != 1:
             raise ValueError("invalid A,B value")
         return s%B
+
+
+    
