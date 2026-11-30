@@ -62,14 +62,6 @@ class RSA:
 
         return result
 
-    def private_key_generation(self):
-        '''
-        we get d by:
-            ed = 1 (mod euler(n))
-        '''
-        euler_n = (self.p-1)*(self.q-1)
-        return multInverse().multiplicative_inverse(65537, euler_n)
-
     def encrypt(self,message):
         return self.pow(message,self.keyset.publicKey,self.keyset.n)
 
